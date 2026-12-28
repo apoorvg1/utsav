@@ -1,0 +1,7 @@
+{
+  "name": "Utsav \u2014 India's Festival Calendar",
+  "description": "Discover local festivals, rituals, and celebrations across India with calendar views, photo galleries, and trip planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

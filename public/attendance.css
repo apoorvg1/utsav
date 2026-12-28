@@ -1,0 +1,9 @@
+.attend{background:#f7f1e6;color:#382919;border-radius:14px;padding:16px;margin:16px 0;font:15px/1.5 system-ui}
+.attend strong{font-size:17px}
+#detail .attend p{font:inherit;margin:8px 0 12px;color:inherit}
+#detail .attend div{display:flex;flex-wrap:wrap;gap:8px 16px}
+#detail .attend a{margin:0;color:#933412;text-decoration:underline;text-underline-offset:3px;font:600 14px/1.6 system-ui}
+.attend details{padding:10px;background:#fffaf2;border-radius:8px}
+.attend summary,.visitorNotes summary{cursor:pointer;font-weight:600}
+.visitorNotes{margin:18px 0}
+.attend details+div{margin-top:12px}
